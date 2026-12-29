@@ -5,7 +5,7 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://fullbloomcounseling.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://fullbloomcounseling.com/blog/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -637,6 +637,12 @@
   <url>
     <loc>https://fullbloomcounseling.com/blog/crying-in-therapy/</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fullbloomcounseling.com/blog/new-years-resolutions-therapist/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
