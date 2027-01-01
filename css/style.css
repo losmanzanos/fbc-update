@@ -2580,3 +2580,17 @@ html.menu-lock, html.menu-lock body { overscroll-behavior: none; }
   color: var(--petal-dark);
   border-bottom: 1px solid rgba(170, 148, 128, .12);
 }
+
+/* Footer: sister sites, on their own row under the link columns */
+.ft-also { display: grid; grid-template-columns: 1fr 2fr 2fr; gap: 24px 40px; align-items: start; padding: 32px 0 40px; border-top: 1px solid rgba(58,46,36,.14); }
+.ft-also .ft-label { color: var(--petal-dark); padding-top: 7px; }
+.ft-also a { display: flex; flex-direction: column; gap: 6px; text-decoration: none; }
+.ft-also strong { font-family: var(--font-serif); font-weight: 500; font-size: 1.18rem; line-height: 1.35; color: var(--bark); transition: color .3s ease; }
+.ft-also a:hover strong { color: var(--petal-dark); }
+@media (max-width: 760px) {
+  .ft-also { grid-template-columns: 1fr 1fr; gap: 18px 20px; padding: 28px 0 36px; }
+  .ft-also .ft-label { grid-column: 1 / -1; padding-top: 0; }
+}
+@media (max-width: 380px) {
+  .ft-also { grid-template-columns: 1fr; }
+}
